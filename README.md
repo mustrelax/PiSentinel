@@ -308,6 +308,45 @@ Roboflow Universe (`relaxw0w/drone-detection-new-peksv-ayinf`).
 - The server triangulates two bearings only if the ray intersection angle is at least 15°
   and otherwise uses inverse-variance weighting.
 
+### Changes in this release (revision R2)
+
+- **Swarm mode** (`tracking/swarm.py`, `SWARM_*` in `config.py`): tracks closer than
+  `max(SWARM_LINK_PX, 4 × mean box size)` form groups. Inside a group, tracks observed as
+  separate detections in the same frame are never merged, new tracks are suppressed only on
+  box overlap, and associations are gated by the box size. For a group of at least three
+  observed tracks the controller keeps the group's bounding box inside a safe window
+  (`SWARM_AIM = "contain"`) instead of centring one track.
+- The confidence-scaled measurement noise was removed (`KF_CONF_SCALED_R = False`); the
+  constant `KF_R0 = 1.6` px² is the mean value of the former rule.
+- Only the drone class is passed to the tracker (`TRACK_CLASS_IDS = [0]`).
+- A locked track that has not been updated for more than `STALE_TRACK_FRAMES` frames is
+  handled like a lost track by the controller.
+- The server detaches a contributor whose reports are inconsistent with the other
+  contributors of its global track for three consecutive reports (consistency check in
+  `central_server/globalTrackManager.js`).
+- `main.py --ff-gain <K> --swarm on|off --servo-log-every <N>` switch the experiments
+  without editing `config.py`; `[SERVO]` control lines are logged again.
+- Measurement tools: `tools/hw_monitor.py` (temperature, throttling, clock, load and
+  PMIC power of the Pi 5), `tools/ms_clock.html` (glass-to-glass delay).
+
+R2 analyses (`paper/analysis/r2/`, outputs in `paper/results/r2/`):
+
+```bash
+cd paper/analysis
+# swarm mode on frozen detections (baselines are taken from the R1 results) and in closed loop
+python r2/ablation_r2.py tracker_ablation ../.. ../results/r2 ../results/tracker_ablation_raw.json
+python r2/closed_loop.py tracker_ablation ../.. ../results/r2 20
+python r2/summarize_swarm.py ../results/r2 ../results/tracker_ablation_raw.json ../results/r2
+python r2/r_check.py tracker_ablation ../.. ../results/r2        # constant vs confidence-scaled R
+# server fusion under node dropouts and wrong associations (Node.js, unmodified server code)
+node r2/fusion_robustness.js ../../central_server fusion_robustness_raw.json 30
+python r2/summarize_fusion.py fusion_robustness_raw.json ../results/r2
+# measurements on the node
+python r2/fa_eval.py --video sky.mp4 --out fa_out              # false alarms per hour
+python r2/size_eval.py --data <valid split> --out size_out    # accuracy by object size
+python r2/hw_analysis.py --ff-on ff_on_1.log --ff-off ff_off_1.log --hw-load hw_load.csv --g2g g2g.csv --out hw_out
+```
+
 ---
 
 ## License

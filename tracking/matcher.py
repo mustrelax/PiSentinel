@@ -129,8 +129,19 @@ class HungarianMatcher:
         
         return cost_matrix
     
-    def match(self, tracks, detections):
+    @staticmethod
+    def _centre_gate_ok(pred_box, det_box, factor):
+        # Swarm mode: the detection centre must lie within `factor` box sizes of the
+        # predicted centre (prevents a member from taking over a neighbour's detection).
+        pcx, pcy = (pred_box[0] + pred_box[2]) / 2, (pred_box[1] + pred_box[3]) / 2
+        dcx, dcy = (det_box[0] + det_box[2]) / 2, (det_box[1] + det_box[3]) / 2
+        size = max(pred_box[2] - pred_box[0], pred_box[3] - pred_box[1],
+                   det_box[2] - det_box[0], det_box[3] - det_box[1])
+        return math.hypot(dcx - pcx, dcy - pcy) <= factor * size
+
+    def match(self, tracks, detections, gated_ids=None):
         # Perform Hungarian matching with stricter thresholds.
+        # gated_ids: track ids (swarm-group members) that get the additional centre gate.
         if len(tracks) == 0:
             return [], [], list(range(len(detections)))
         if len(detections) == 0:
@@ -156,7 +167,13 @@ class HungarianMatcher:
             else:
                 threshold = self.max_iou_distance
             
-            if cost_matrix[t_idx, d_idx] < threshold:
+            gate_ok = True
+            if (gated_ids and track.track_id in gated_ids
+                    and track.time_since_update <= config.STALE_TRACK_FRAMES):
+                gate_ok = self._centre_gate_ok(track.get_predicted_box(), detections[d_idx],
+                                               config.SWARM_GATE_SIZE_FACTOR)
+
+            if cost_matrix[t_idx, d_idx] < threshold and gate_ok:
                 matches.append((t_idx, d_idx))
                 unmatched_detections.remove(d_idx)
             else:

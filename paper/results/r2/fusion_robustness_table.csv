@@ -1,0 +1,19 @@
+scenario|consistency,median err (window) m,p90 err (window) m,dual-source frac,ghost globals/tick,contaminated ticks,global-id changes/UAV,recovery s,detaches/run
+base|nocheck,4.9,11.7,1.00,0.00,0.00,0.13,None,0.00
+base|check,4.9,11.7,1.00,0.00,0.00,0.13,None,0.00
+drop3s|nocheck,6.9,19.3,0.80,0.01,0.02,0.29,0.2000000000001947,0.00
+drop3s|check,6.9,19.3,0.80,0.01,0.02,0.31,0.2000000000001947,0.07
+drop10s|nocheck,10.3,26.4,0.36,0.05,0.10,1.66,0.20000000000029416,0.00
+drop10s|check,10.2,26.2,0.37,0.04,0.10,1.86,0.20000000000029416,1.20
+disconnect|nocheck,11.1,28.0,0.21,0.05,0.10,1.72,0.20000000000029416,0.00
+disconnect|check,11.1,28.0,0.21,0.05,0.10,1.92,0.20000000000029416,1.20
+loss30|nocheck,5.4,12.2,1.00,0.00,0.00,0.09,None,0.00
+loss30|check,5.4,12.2,1.00,0.00,0.00,0.11,None,0.07
+reid|nocheck,4.9,11.3,0.99,0.00,0.00,0.18,None,0.00
+reid|check,4.9,11.3,0.99,0.00,0.00,0.18,None,0.00
+reid_nolost|nocheck,5.1,12.2,0.92,0.45,0.00,1.60,None,0.00
+reid_nolost|check,5.1,12.2,0.92,0.45,0.00,1.60,None,0.00
+swap|nocheck,14.9,40.5,0.70,0.90,0.99,1.03,None,0.00
+swap|check,7.6,27.1,0.91,0.20,0.57,1.62,None,2.37
+swap1s|nocheck,5.6,16.6,1.00,0.00,0.37,0.84,None,0.00
+swap1s|check,5.6,16.6,1.00,0.00,0.37,0.84,None,0.00

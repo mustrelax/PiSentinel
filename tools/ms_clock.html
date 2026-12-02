@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ms clock</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #fff; color: #000; font-family: "Consolas", "DejaVu Sans Mono", monospace;
+         display: flex; align-items: center; justify-content: center; height: 100vh; }
+  #t { font-size: 14vw; font-weight: 700; letter-spacing: 0.02em; }
+</style>
+</head>
+<body>
+<!-- Glass-to-glass latency: show this page full screen, point the node camera at it, open the
+     operator dashboard next to it and photograph both; delay = clock - clock seen in the stream. -->
+<div id="t">0</div>
+<script>
+  const el = document.getElementById("t");
+  const t0 = performance.now();
+  function tick() {
+    const ms = Math.floor(performance.now() - t0) % 1000000;
+    el.textContent = String(ms).padStart(6, "0");
+    requestAnimationFrame(tick);
+  }
+  tick();
+</script>
+</body>
+</html>

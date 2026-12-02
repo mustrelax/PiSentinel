@@ -6,6 +6,7 @@ from collections import deque
 import config
 from tracking.track import Track
 from tracking.matcher import HungarianMatcher
+from tracking.swarm import find_groups
 
 logger = logging.getLogger(__name__)
 
@@ -40,17 +41,51 @@ class MultiObjectTracker:
         
         # NEW: Track creation throttle
         self.last_track_creation_frame = 0
-    
+
+        # Swarm mode: proximity groups and co-detection memory
+        self.groups = []
+        self._grouped_ids = set()
+        self._codetected = {}   # (id_a, id_b) -> last frame both were matched to different detections
+
+    def _pair(self, a, b):
+        return (a, b) if a < b else (b, a)
+
+    def _record_codetections(self, matches):
+        # Two tracks matched to different detections in the same frame are distinct objects.
+        if not config.SWARM_MODE_ENABLED or len(matches) < 2:
+            return
+        near = 2.0 * config.SWARM_LINK_PX
+        upd = [self.tracks[ti] for ti, _ in matches]
+        for i in range(len(upd)):
+            for j in range(i + 1, len(upd)):
+                a, b = upd[i], upd[j]
+                if math.hypot(a.kf.x[0] - b.kf.x[0], a.kf.x[1] - b.kf.x[1]) < near:
+                    self._codetected[self._pair(a.track_id, b.track_id)] = self.frame_count
+        if self.frame_count % 300 == 0:   # forget stale pairs
+            keep = self.frame_count - config.SWARM_CODETECT_MEMORY
+            self._codetected = {k: v for k, v in self._codetected.items() if v >= keep}
+
+    def _recently_codetected(self, a, b):
+        f = self._codetected.get(self._pair(a.track_id, b.track_id))
+        return f is not None and self.frame_count - f <= config.SWARM_CODETECT_MEMORY
+
     def _should_suppress_new_track(self, detection):
         # Prevent ID explosion in swarm regions.
         x1, y1, x2, y2 = detection
         cx, cy = (x1 + x2) / 2, (y1 + y2) / 2
-        
+
         # Check if too close to any existing confirmed track
         for track in self.tracks:
             if track.state != Track.CONFIRMED:
                 continue
-            
+
+            if config.SWARM_MODE_ENABLED and track.track_id in self._grouped_ids:
+                # Swarm mode: members may be closer than the suppression radius, so a new
+                # track is suppressed only if the detection overlaps the track's predicted box.
+                if self.matcher.iou(track.get_predicted_box(), detection) > config.SWARM_SUPPRESS_IOU:
+                    return True
+                continue
+
             tx, ty = track.kf.x[0], track.kf.x[1]
             distance = math.sqrt((cx - tx)**2 + (cy - ty)**2)
             
@@ -82,7 +117,12 @@ class MultiObjectTracker:
                     continue
                 if track_b.state != Track.CONFIRMED:
                     continue
-                
+
+                # Swarm mode: never merge two tracks that were recently observed as
+                # separate detections in the same frame (they are different UAVs).
+                if config.SWARM_MODE_ENABLED and self._recently_codetected(track_a, track_b):
+                    continue
+
                 distance = track_a.distance_to(track_b)
                 
                 if distance < self.MERGE_DISTANCE:
@@ -184,13 +224,15 @@ class MultiObjectTracker:
         
         # STEP 2: Associate detections to tracks (Hungarian)
         matches, unmatched_tracks, unmatched_detections = self.matcher.match(
-            self.tracks, detections
+            self.tracks, detections,
+            gated_ids=self._grouped_ids if config.SWARM_MODE_ENABLED else None
         )
         
         # STEP 3: Update matched tracks
         for track_idx, det_idx in matches:
             self.tracks[track_idx].update(detections[det_idx], confidences[det_idx], self.frame_count)
-        
+        self._record_codetections(matches)
+
         # STEP 4: Mark missed tracks
         for track_idx in unmatched_tracks:
             self.tracks[track_idx].mark_missed()
@@ -241,6 +283,13 @@ class MultiObjectTracker:
         
         if deleted_count > 0:
             logger.info(f"[TRACK] Deleted {deleted_count} track(s), remaining: {len(self.tracks)}")
+
+        # STEP 9: Swarm grouping (used in the next frame's suppression and by the controller)
+        if config.SWARM_MODE_ENABLED:
+            self.groups = find_groups(self.tracks)
+            self._grouped_ids = set().union(*(g.ids() for g in self.groups)) if self.groups else set()
+        else:
+            self.groups, self._grouped_ids = [], set()
     
     def get_all_tracks(self):
         # Return all tracks for external processing

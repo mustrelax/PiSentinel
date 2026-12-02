@@ -214,3 +214,23 @@ SWARM_DENSITY_RADIUS = 220
 
 # Performance: update 3D estimation for passive tracks less frequently
 PASSIVE_3D_UPDATE_INTERVAL = 3
+
+# ----- SWARM MODE (R2) -----
+# Proximity groups of tracks; see tracking/swarm.py
+SWARM_MODE_ENABLED = True
+SWARM_MIN_MEMBERS = 2            # tracks in a proximity group to enable swarm rules
+SWARM_LINK_PX = 220              # link distance between group members (px)
+SWARM_LINK_SIZE_FACTOR = 4.0     # ... or this multiple of the mean box size, if larger
+SWARM_CODETECT_MEMORY = 30       # frames: tracks seen as separate detections are not merged
+SWARM_SUPPRESS_IOU = 0.3         # new track inside a group suppressed only above this IoU
+SWARM_FRAMING_MIN_MEMBERS = 3    # group size at which the camera frames the whole group
+SWARM_FRAME_MARGIN_PX = 70       # safe-window margin for group containment (px)
+STALE_TRACK_FRAMES = 2           # locked track not updated for more frames -> reduced authority (as LOST)
+SWARM_GATE_SIZE_FACTOR = 2.5     # group members: detection centre within this many box sizes
+SWARM_AIM = "contain"            # group aim: "contain" (keep box in safe window), "bbox", "centroid"
+SERVO_LOG_EVERY = 6              # [SERVO] control log line every N frames (about 5 Hz); 0 = off
+
+# ----- CLASS FILTER (R2) -----
+TRACK_CLASS_IDS = [0]            # detector classes passed to the tracker (0 = drone); None = all
+KF_CONF_SCALED_R = False         # R1 confidence-scaled measurement noise (removed in R2)
+KF_R0 = 1.6                      # constant measurement noise variance R0 (px^2); R1 used 2.0 with confidence scaling

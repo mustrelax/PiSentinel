@@ -85,13 +85,45 @@ const BEARING_SIGMA_DEG = 1.0;      // EO bearing precision (matches Pi GEOLOC_B
                                     // contributor.uncertainty_m (which is dominated by range error
                                     // at long range) over-states σ by 5-10×.
 const BEARING_SIGMA_RAD = BEARING_SIGMA_DEG * Math.PI / 180;
+// R2: contributor consistency check. A device's report that is inconsistent (normalised distance
+// >= CONSISTENCY_GATE, with the same motion term as _gateMatch) with every other fresh contributor
+// of its global track for CONSISTENCY_STRIKES consecutive reports is detached and re-associated.
+// Catches persistent wrong associations, e.g. a Pi-side identity swap between two close UAVs.
+const CONSISTENCY_CHECK = true;
+const CONSISTENCY_GATE = 3.0;
+const CONSISTENCY_STRIKES = 3;
 
 class GlobalTrackManager {
-    constructor() {
+    constructor(opts = {}) {
+        this.consistencyCheck = opts.consistencyCheck !== undefined ? !!opts.consistencyCheck : CONSISTENCY_CHECK;
         this.globalTracks = new Map();      // globalId -> {id, contributors:Map, fused, _trail, _velocity, _lastUpdateTs, ...}
         this.orphanedTracks = new Map();    // globalId -> {lastFused, lastVelocity, orphanedAt, lastMethod}
         this.contributorIndex = new Map();  // "device::trackId" -> globalId
         this._nextId = 1;
+        this._strikes = new Map();          // "device::trackId" -> consecutive inconsistent reports
+        this.detachCount = 0;               // number of consistency detaches (diagnostics)
+    }
+
+    // True if `report` has been inconsistent with all other fresh contributors of `track`
+    // for CONSISTENCY_STRIKES consecutive reports.
+    _inconsistent(track, report, sigma, now, contribKey) {
+        let minDNorm = Infinity;
+        for (const [dev, c] of track.contributors) {
+            if (dev === report.deviceName || (now - c.lastUpdate) >= STALE_CONTRIB_MS) continue;
+            const dt_s = Math.abs(now - c.lastUpdate) / 1000;
+            const motionSigma = MAX_TARGET_VELOCITY_M_S * dt_s * 0.5;
+            const d = Math.hypot(report.world.x - c.world.x, report.world.y - c.world.y,
+                                 report.world.z - c.world.z);
+            const s = Math.sqrt(sigma * sigma + c.uncertainty_m * c.uncertainty_m + motionSigma * motionSigma);
+            minDNorm = Math.min(minDNorm, s > 0 ? d / s : Infinity);
+        }
+        if (minDNorm === Infinity || minDNorm < CONSISTENCY_GATE) {
+            this._strikes.delete(contribKey);
+            return false;
+        }
+        const n = (this._strikes.get(contribKey) || 0) + 1;
+        this._strikes.set(contribKey, n);
+        return n >= CONSISTENCY_STRIKES;
     }
 
     ingest(report) {
@@ -119,6 +151,27 @@ class GlobalTrackManager {
         // Step 1: re-key — already a contributor of some active global track?
         let globalId = this.contributorIndex.get(contribKey);
         let track = globalId != null ? this.globalTracks.get(globalId) : null;
+        let excludeGid = null;
+        if (track && this.consistencyCheck && this._inconsistent(track, report, sigma, now, contribKey)) {
+            // Detach this contributor and re-associate the report below (Step 2), excluding
+            // the global it was just detached from.
+            this._strikes.delete(contribKey);
+            this.contributorIndex.delete(contribKey);
+            track.contributors.delete(report.deviceName);
+            this.detachCount++;
+            console.log(`[GTM] consistency detach ${contribKey} from G${track.id}`);
+            if (track.contributors.size === 0) {
+                this.orphanedTracks.set(track.id, {
+                    lastFused: { ...track.fused }, lastVelocity: track._velocity || null,
+                    orphanedAt: now, lastMethod: track._method || 'single',
+                });
+                this.globalTracks.delete(track.id);
+            } else {
+                this._recomputeFusion(track);
+            }
+            excludeGid = track.id;
+            track = null;
+        }
         if (track) {
             track.contributors.set(report.deviceName, contrib);
             this._recomputeFusion(track);
@@ -146,6 +199,7 @@ class GlobalTrackManager {
         let bestId = null, bestDNorm = Infinity, bestSource = null;
         let secondDNorm = Infinity;
         for (const [gid, gtrack] of this.globalTracks) {
+            if (gid === excludeGid) continue;
             const existing = gtrack.contributors.get(report.deviceName);
             if (existing && (now - existing.lastUpdate) < STALE_CONTRIB_MS) continue;
             const match = this._gateMatch(report, sigma, gtrack.fused, gtrack._velocity, gtrack._lastUpdateTs, now);

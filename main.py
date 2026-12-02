@@ -65,8 +65,23 @@ def main():
         choices=["real_camera", "simulation"],
         help="Operating mode: 'real_camera' or 'simulation'."
     )
+    # R2 experiment switches (override config.py without editing it)
+    parser.add_argument("--ff-gain", type=float, default=None,
+                        help="Feed-forward gain for pan and tilt (e.g. 0 to disable, default from config).")
+    parser.add_argument("--swarm", choices=["on", "off"], default=None,
+                        help="Swarm mode (grouping, identity rules and group framing).")
+    parser.add_argument("--servo-log-every", type=int, default=None,
+                        help="Write a [SERVO] control log line every N frames (0 = off).")
     args = parser.parse_args()
+    if args.ff_gain is not None:
+        config.FF_GAIN_PAN = config.FF_GAIN_TILT = args.ff_gain
+    if args.swarm is not None:
+        config.SWARM_MODE_ENABLED = (args.swarm == "on")
+    if args.servo_log_every is not None:
+        config.SERVO_LOG_EVERY = args.servo_log_every
     logger.info(f"Starting in {args.mode} mode.")
+    logger.info(f"[CONFIG] FF_GAIN={config.FF_GAIN_PAN} SWARM_MODE={config.SWARM_MODE_ENABLED} "
+                f"SERVO_LOG_EVERY={getattr(config, 'SERVO_LOG_EVERY', 0)}")
 
     # 1. Create shared resources
     frame_source = FrameSource()

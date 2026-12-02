@@ -60,7 +60,8 @@ class Track:
         # TUNED for stability
         # TUNED for RESPONSIVENESS (User request: fix lag/memory issue)
         # Trust detection MORE (Lower R) - was 8
-        self.kf.R = np.array([[2,0], [0,2]], dtype=float) 
+        r0 = getattr(config, "KF_R0", 2.0)   # measurement noise variance R0 (px^2)
+        self.kf.R = np.array([[r0, 0], [0, r0]], dtype=float)
         
         # Process noise: position=10, velocity=10 (was 50 — caused jittery velocity estimates)
         self.kf.Q = np.array([
@@ -383,17 +384,18 @@ class Track:
         # the 0.3-alpha EMA above).
         self._width_history.append(float(new_w))
         
-        # Adaptive R based on confidence
         adaptive_R = self.kf.R.copy()
-        
-        # Lower confidence = higher R (trust detection less)
-        confidence_factor = max(0.5, 2.0 - confidence * 1.5)
-        adaptive_R *= confidence_factor
-        
-        # Fast moving = trust detection more
-        if self.is_fast_moving():
-            adaptive_R *= 0.8
-        
+        # Confidence-scaled measurement noise (R1 method, Eq. adaptR). Removed in R2: the
+        # ablation showed no gain with uninformative confidence and +0.008 IDF1 with
+        # informative confidence; KF_CONF_SCALED_R = True restores it.
+        if getattr(config, "KF_CONF_SCALED_R", False):
+            # Lower confidence = higher R (trust detection less)
+            confidence_factor = max(0.5, 2.0 - confidence * 1.5)
+            adaptive_R *= confidence_factor
+            # Fast moving = trust detection more
+            if self.is_fast_moving():
+                adaptive_R *= 0.8
+
         self.kf.update(z=np.array([cx, cy]), R=adaptive_R)
         
         self.last_detection = detection

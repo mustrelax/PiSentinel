@@ -9,6 +9,7 @@ from ultralytics import YOLO
 
 import config
 from tracking.multi_tracker import MultiObjectTracker
+from tracking.swarm import group_of
 from tracking.threat_analyzer import SwarmAwareThreatAnalyzer
 from tracking.track_logger import TrackLoggerManager
 from visualization.hud import draw_hud, draw_roi_rect, draw_servo_crosshair, draw_dashed_rect
@@ -46,6 +47,8 @@ class TrackingController:
         
         # Multi-object tracker
         self.mot = MultiObjectTracker()
+        self.active_group = None   # swarm mode: group currently framed by the camera
+        self._group_aim = None     # fresh member ids of the framed group (aim-point key)
         
         # CLAHE object
         self.clahe = cv2.createCLAHE(
@@ -612,27 +615,54 @@ class TrackingController:
         self.last_known_tilt = self.tilt_angle
         
         # Get target position directly from Kalman state (no EMA layer)
-        sx = int(active_track.kf.x[0])
-        sy = int(active_track.kf.x[1])
-        
+        px = float(active_track.kf.x[0])
+        py = float(active_track.kf.x[1])
+
         # Get velocity from Kalman state (px/sec)
         vx = active_track.kf.x[2]
         vy = active_track.kf.x[3]
-        
+
+        # SWARM MODE (group framing): if the locked track belongs to a group of at least
+        # SWARM_FRAMING_MIN_MEMBERS tracks, aim at the centre of the group's bounding box
+        # and use the mean member velocity for feed-forward, so the whole group stays in view.
+        self.active_group = None
+        if config.SWARM_MODE_ENABLED:
+            grp = group_of(active_track, self.mot.groups)
+            if grp is not None and grp.n_fresh >= config.SWARM_FRAMING_MIN_MEMBERS:
+                self.active_group = grp
+                px, py = grp.aim
+                vx, vy = grp.vx, grp.vy
+        # When the aim point switches between a single track and a group, or members join
+        # or leave the group, the PID input steps; drop the derivative for that frame
+        # (simple_pid uses derivative on measurement) instead of producing a kick.
+        aim_key = self.active_group.fresh_ids if self.active_group is not None else None
+        if aim_key != self._group_aim:
+            self.pid_pan._last_input = None
+            self.pid_tilt._last_input = None
+            self._group_aim = aim_key
+
+        sx, sy = int(px), int(py)
+
         # Latency compensation: predict position forward by capture delay
         # Compensates for HDMI capture card + inference pipeline latency
         if config.LATENCY_COMPENSATION_ENABLED:
             dt_comp = config.LATENCY_COMPENSATION_MS / 1000.0
-            sx = int(active_track.kf.x[0] + vx * dt_comp)
-            sy = int(active_track.kf.x[1] + vy * dt_comp)
+            sx = int(px + vx * dt_comp)
+            sy = int(py + vy * dt_comp)
         
         # Calculate error from frame center
         dx = sx - center_x
         dy = sy - center_y
         radius = math.sqrt(dx**2 + dy**2)
         
-        # LOST TARGET: Different behavior based on speed history
-        if active_track.state == active_track.LOST:
+        # LOST TARGET: Different behavior based on speed history.
+        # A track that has not been updated for more than STALE_TRACK_FRAMES frames is
+        # treated the same way: its image position no longer reflects the camera motion.
+        # In group framing the aim point comes from freshly observed members, so full
+        # authority is kept even if the locked member itself is coasting.
+        if self.active_group is None and (
+                active_track.state == active_track.LOST
+                or active_track.time_since_update > config.STALE_TRACK_FRAMES):
             avg_speed = active_track.get_average_speed()
             if active_track.hits < 10:
                 effective_dead_zone = 9999
@@ -709,9 +739,10 @@ class TrackingController:
             self._last_ff_time = time.monotonic()
         
         # Combined output: PID (reactive) + FF (proactive)
+        pid_pan_out, pid_tilt_out = pan_corr, tilt_corr
         pan_corr += ff_pan
         tilt_corr += ff_tilt
-        
+
         # === RATE LIMITING + ANTI-WINDUP (Eq. 14, 21) ===
         pan_corr, tilt_corr, saturated = self._apply_servo_smoothing(pan_corr, tilt_corr, radius)
         
@@ -730,7 +761,16 @@ class TrackingController:
         # Clamp to servo limits
         self.pan_angle = np.clip(self.pan_angle, config.PAN_MIN, config.PAN_MAX)
         self.tilt_angle = np.clip(self.tilt_angle, config.TILT_MIN, config.TILT_MAX)
-        
+
+        # Control log (parsed by paper/analysis/log_analysis.py): every SERVO_LOG_EVERY frames
+        every = getattr(config, "SERVO_LOG_EVERY", 0)
+        if every and self.frame_count % every == 0:
+            logger.info(
+                f"[SERVO] id={active_track.track_id} err_px=({dx:+.1f},{dy:+.1f}) r={radius:.1f} "
+                f"pid=({pid_pan_out:+.4f},{pid_tilt_out:+.4f}) ff=({ff_pan:+.4f},{ff_tilt:+.4f}) "
+                f"cmd=({pan_corr:+.4f},{tilt_corr:+.4f}) ang=({self.pan_angle:.2f},{self.tilt_angle:.2f}) "
+                f"sat={int(bool(saturated))} group={self.active_group.size if self.active_group else 0}")
+
         # Visualization
         if active_track.state == active_track.LOST:
             color = (0, 165, 255)  # Orange for prediction mode
@@ -744,7 +784,14 @@ class TrackingController:
             cv2.line(frame, (sx, sy - size), (sx, sy + size), color, 3)
             cv2.circle(frame, (sx, sy), 6, color, -1)
 
-        
+        if self.active_group is not None:
+            g = self.active_group
+            draw_dashed_rect(frame, (int(g.x1), int(g.y1)), (int(g.x2), int(g.y2)),
+                             config.HUD_COLOR_WARNING, 1)
+            cv2.putText(frame, f"SWARM MODE: {g.size} tracks", (10, 100),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.5, config.HUD_COLOR_WARNING, 1)
+
+
         return frame
     
     def toggle_preprocessing(self):
@@ -891,7 +938,10 @@ class TrackingController:
                 conf_thresh = config.SEARCH_CONF_THRESHOLD
             
             t_inf_start = cv2.getTickCount()
-            results = self.model(processed_frame, verbose=False, conf=conf_thresh)
+            # Only the UAV class is passed to the tracker; bird/airplane/helicopter detections
+            # are discarded (TRACK_CLASS_IDS = None keeps all classes, as in the recorded sessions).
+            results = self.model(processed_frame, verbose=False, conf=conf_thresh,
+                                 classes=getattr(config, "TRACK_CLASS_IDS", None))
             t_inf_end = cv2.getTickCount()
             self.last_inference_ms = (t_inf_end - t_inf_start) * 1000.0 / cv2.getTickFrequency()
             self.inference_ran = True
@@ -1013,6 +1063,7 @@ class TrackingController:
             self.pid_tilt.reset()
             self._ff_vx = 0.0
             self._ff_vy = 0.0
+            self._group_aim = None
 
             # Update last locked pos immediately
             if active_track:
