@@ -2,9 +2,10 @@
 
 Evaluates the deployed weights on a YOLO-format split (images/ + labels/, class 0 = drone)
 at the deployment operating point (320 px input, confidence 0.25, NMS IoU 0.45) and reports,
-for drone boxes binned by their width at the 640 x 480 sensor resolution of the node,
-recall at IoU >= 0.5, precision of the drone detections in the same bin, and AP@50
-(all-point interpolation, detections assigned to a bin by their own width).
+for drone boxes binned by their width at the 640-px sensor width of the node,
+recall at IoU >= 0.5, precision and AP@50 (all-point interpolation; as in COCO, a true
+positive is counted in the bin of its ground-truth box, a false positive in the bin of
+its own width).
 
 Usage:  python3 paper/analysis/r2/size_eval.py --data <split dir> --out size_out
                 [--model weights/pisentinel_v3_yolo11n-p2_320.pt]
@@ -15,8 +16,8 @@ from pathlib import Path
 
 import numpy as np
 
-BINS = [(0, 16), (16, 32), (32, 64), (64, 10_000)]
-NAMES = ["< 16 px", "16-32 px", "32-64 px", ">= 64 px"]
+BINS = [(0, 24), (24, 32), (32, 48), (48, 10_000)]
+NAMES = ["< 24 px", "24-32 px", "32-48 px", ">= 48 px"]
 SENSOR_W = 640.0
 
 
@@ -44,7 +45,8 @@ def ap(scores, tp, n_gt):
 def main():
     root = Path(__file__).resolve().parents[3]
     ap_ = argparse.ArgumentParser()
-    ap_.add_argument("--data", required=True)
+    ap_.add_argument("--data", required=True, nargs="+", help="one or more split dirs")
+    ap_.add_argument("--gt-drone-class", type=int, default=0, help="drone class id in the labels")
     ap_.add_argument("--out", default="size_out")
     ap_.add_argument("--model", default=str(root / "weights" / "pisentinel_v3_yolo11n-p2_320.pt"))
     ap_.add_argument("--conf", type=float, default=0.25)
@@ -52,16 +54,16 @@ def main():
     a = ap_.parse_args()
     from ultralytics import YOLO
     model = YOLO(a.model, task="detect")
-    data = Path(a.data)
-    imgs = sorted(p for p in (data / "images").glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".bmp"))
+    imgs = sorted(p for d in a.data for p in (Path(d) / "images").glob("*")
+                  if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".bmp"))
     gt_w, matched_at = [], []                       # per GT drone box: width (sensor px), matched?
     det_w, det_s, det_tp = [], [], []               # per drone detection
     for p in imgs:
-        lab = data / "labels" / (p.stem + ".txt")
+        lab = p.parent.parent / "labels" / (p.stem + ".txt")
         g = np.loadtxt(lab, ndmin=2) if lab.exists() and lab.stat().st_size else np.zeros((0, 5))
         r = model(str(p), verbose=False, conf=a.eval_conf, iou=0.45, imgsz=320)[0]
         H, W = r.orig_shape
-        g = g[g[:, 0] == 0] if len(g) else g
+        g = g[g[:, 0] == a.gt_drone_class] if len(g) else g
         gb = np.stack([(g[:, 1] - g[:, 3] / 2) * W, (g[:, 2] - g[:, 4] / 2) * H,
                        (g[:, 1] + g[:, 3] / 2) * W, (g[:, 2] + g[:, 4] / 2) * H], 1) if len(g) else np.zeros((0, 4))
         scale = SENSOR_W / W                         # widths expressed at the node's sensor resolution
@@ -83,7 +85,10 @@ def main():
                     used[j] = True
                     tp = 1
                     best_conf_match[j] = s
-            det_w.append((d[2] - d[0]) * scale)
+            # COCO-style: a true positive belongs to the size bin of its ground-truth box,
+            # an unmatched detection to the bin of its own width
+            w_ref = (gb[j, 2] - gb[j, 0]) if tp else (d[2] - d[0])
+            det_w.append(w_ref * scale)
             det_s.append(float(s))
             det_tp.append(tp)
         for k in range(len(gb)):
@@ -108,6 +113,8 @@ def main():
                   "ap50": ap(det_s, det_tp, len(gt_w))}
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
+    np.savez(out / "size_raw.npz", gt_w=gt_w, matched_at=matched_at, det_w=det_w, det_s=det_s, det_tp=det_tp)
+    res["gt_width_percentiles"] = {q: float(np.percentile(gt_w, q)) for q in (5, 25, 50, 75, 95)}
     (out / "size_result.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print(json.dumps(res, indent=1))
 

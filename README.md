@@ -341,9 +341,13 @@ python r2/r_check.py tracker_ablation ../.. ../results/r2        # constant vs c
 # server fusion under node dropouts and wrong associations (Node.js, unmodified server code)
 node r2/fusion_robustness.js ../../central_server fusion_robustness_raw.json 30
 python r2/summarize_fusion.py fusion_robustness_raw.json ../results/r2
-# measurements on the node
-python r2/fa_eval.py --video sky.mp4 --out fa_out              # false alarms per hour
-python r2/size_eval.py --data <valid split> --out size_out    # accuracy by object size
+# PID with and without feed-forward in the closed-loop simulation
+python r2/ff_sim.py tracker_ablation ../.. ../results/r2 12
+python r2/summarize_ff.py ../results/r2 ../results/r2
+# detector: accuracy by object size (public dataset version, drone = class 2 there) and false alarms
+python r2/size_eval.py --data <valid> <test> --gt-drone-class 2 --out size_out
+python r2/fa_eval.py --video-dir <videos without UAVs> [--keep-aspect] --out fa_out
+# measurements on the node (not available for R2: the prototype is no longer available)
 python r2/hw_analysis.py --ff-on ff_on_1.log --ff-off ff_off_1.log --hw-load hw_load.csv --g2g g2g.csv --out hw_out
 ```
 

@@ -1,0 +1,3923 @@
+{
+ "model": "pisentinel_v3_yolo11n-p2_320.pt",
+ "conf": 0.25,
+ "imgsz": 320,
+ "all": {
+  "videos": 483,
+  "minutes": 19.12933333333334,
+  "frames": 28694,
+  "detections_by_class": {
+   "drone": 1422,
+   "bird": 462
+  },
+  "frames_with_drone_detection": 1420,
+  "frac_frames_with_drone_detection": 0.04948769777653865,
+  "videos_with_confirmed_track": 40,
+  "confirmed_drone_tracks": 45,
+  "per_hour": {
+   "drone_detections": 4460.165888339025,
+   "confirmed_drone_tracks": 141.1444901373109
+  }
+ },
+ "by_tag": {
+  "bird": {
+   "videos": 483,
+   "minutes": 19.12933333333334,
+   "frames": 28694,
+   "detections_by_class": {
+    "drone": 1422,
+    "bird": 462
+   },
+   "frames_with_drone_detection": 1420,
+   "frac_frames_with_drone_detection": 0.04948769777653865,
+   "videos_with_confirmed_track": 40,
+   "confirmed_drone_tracks": 45,
+   "per_hour": {
+    "drone_detections": 4460.165888339025,
+    "confirmed_drone_tracks": 141.1444901373109
+   }
+  }
+ },
+ "confirmed_tracks": [
+  {
+   "video": "train_bird_142.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_142_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_161.mp4",
+   "t_s": 0.7,
+   "crop": "train_bird_161_track001_t000.7s.png"
+  },
+  {
+   "video": "train_bird_163.mp4",
+   "t_s": 0.9,
+   "crop": "train_bird_163_track001_t000.9s.png"
+  },
+  {
+   "video": "train_bird_176.mp4",
+   "t_s": 0.8,
+   "crop": "train_bird_176_track001_t000.8s.png"
+  },
+  {
+   "video": "train_bird_179.mp4",
+   "t_s": 0.4,
+   "crop": "train_bird_179_track001_t000.4s.png"
+  },
+  {
+   "video": "train_bird_179.mp4",
+   "t_s": 3.6,
+   "crop": "train_bird_179_track002_t003.6s.png"
+  },
+  {
+   "video": "train_bird_180.mp4",
+   "t_s": 1.1,
+   "crop": "train_bird_180_track001_t001.1s.png"
+  },
+  {
+   "video": "train_bird_182.mp4",
+   "t_s": 0.4,
+   "crop": "train_bird_182_track001_t000.4s.png"
+  },
+  {
+   "video": "train_bird_185.mp4",
+   "t_s": 1.0,
+   "crop": "train_bird_185_track001_t001.0s.png"
+  },
+  {
+   "video": "train_bird_207.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_207_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_211.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_211_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_217.mp4",
+   "t_s": 0.5,
+   "crop": "train_bird_217_track001_t000.5s.png"
+  },
+  {
+   "video": "train_bird_217.mp4",
+   "t_s": 0.7,
+   "crop": "train_bird_217_track002_t000.7s.png"
+  },
+  {
+   "video": "train_bird_218.mp4",
+   "t_s": 1.9,
+   "crop": "train_bird_218_track001_t001.9s.png"
+  },
+  {
+   "video": "train_bird_231.mp4",
+   "t_s": 0.8,
+   "crop": "train_bird_231_track001_t000.8s.png"
+  },
+  {
+   "video": "train_bird_300.mp4",
+   "t_s": 0.8,
+   "crop": "train_bird_300_track001_t000.8s.png"
+  },
+  {
+   "video": "train_bird_303.mp4",
+   "t_s": 0.8,
+   "crop": "train_bird_303_track001_t000.8s.png"
+  },
+  {
+   "video": "train_bird_303.mp4",
+   "t_s": 1.6,
+   "crop": "train_bird_303_track002_t001.6s.png"
+  },
+  {
+   "video": "train_bird_320.mp4",
+   "t_s": 0.9,
+   "crop": "train_bird_320_track001_t000.9s.png"
+  },
+  {
+   "video": "train_bird_323.mp4",
+   "t_s": 0.6,
+   "crop": "train_bird_323_track001_t000.6s.png"
+  },
+  {
+   "video": "train_bird_354.mp4",
+   "t_s": 0.4,
+   "crop": "train_bird_354_track001_t000.4s.png"
+  },
+  {
+   "video": "train_bird_357.mp4",
+   "t_s": 1.0,
+   "crop": "train_bird_357_track001_t001.0s.png"
+  },
+  {
+   "video": "train_bird_360.mp4",
+   "t_s": 1.0,
+   "crop": "train_bird_360_track001_t001.0s.png"
+  },
+  {
+   "video": "train_bird_360.mp4",
+   "t_s": 3.5,
+   "crop": "train_bird_360_track002_t003.5s.png"
+  },
+  {
+   "video": "train_bird_362.mp4",
+   "t_s": 0.6,
+   "crop": "train_bird_362_track001_t000.6s.png"
+  },
+  {
+   "video": "train_bird_363.mp4",
+   "t_s": 0.4,
+   "crop": "train_bird_363_track001_t000.4s.png"
+  },
+  {
+   "video": "train_bird_363.mp4",
+   "t_s": 3.5,
+   "crop": "train_bird_363_track002_t003.5s.png"
+  },
+  {
+   "video": "train_bird_370.mp4",
+   "t_s": 0.4,
+   "crop": "train_bird_370_track001_t000.4s.png"
+  },
+  {
+   "video": "train_bird_375.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_375_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_389.mp4",
+   "t_s": 0.8,
+   "crop": "train_bird_389_track001_t000.8s.png"
+  },
+  {
+   "video": "train_bird_390.mp4",
+   "t_s": 0.5,
+   "crop": "train_bird_390_track001_t000.5s.png"
+  },
+  {
+   "video": "train_bird_432.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_432_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_440.mp4",
+   "t_s": 0.3,
+   "crop": "train_bird_440_track001_t000.3s.png"
+  },
+  {
+   "video": "train_bird_467.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_467_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_469.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_469_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_479.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_479_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_483.mp4",
+   "t_s": 0.5,
+   "crop": "train_bird_483_track001_t000.5s.png"
+  },
+  {
+   "video": "train_bird_55.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_55_track001_t000.2s.png"
+  },
+  {
+   "video": "train_bird_62.mp4",
+   "t_s": 0.2,
+   "crop": "train_bird_62_track001_t000.2s.png"
+  },
+  {
+   "video": "val_bird_271.mp4",
+   "t_s": 1.4,
+   "crop": "val_bird_271_track002_t001.4s.png"
+  },
+  {
+   "video": "val_bird_381.mp4",
+   "t_s": 1.8,
+   "crop": "val_bird_381_track001_t001.8s.png"
+  },
+  {
+   "video": "val_bird_456.mp4",
+   "t_s": 2.4,
+   "crop": "val_bird_456_track001_t002.4s.png"
+  },
+  {
+   "video": "val_bird_468.mp4",
+   "t_s": 0.2,
+   "crop": "val_bird_468_track001_t000.2s.png"
+  },
+  {
+   "video": "val_bird_480.mp4",
+   "t_s": 0.2,
+   "crop": "val_bird_480_track001_t000.2s.png"
+  },
+  {
+   "video": "val_bird_90.mp4",
+   "t_s": 0.2,
+   "crop": "val_bird_90_track001_t000.2s.png"
+  }
+ ],
+ "per_video": {
+  "train_bird_1.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_10.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_100.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_101.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_102.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_103.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_104.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_105.mp4": {
+   "frames": 26,
+   "seconds": 1.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_106.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_107.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_108.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_109.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 2
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_110.mp4": {
+   "frames": 34,
+   "seconds": 1.36,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_112.mp4": {
+   "frames": 52,
+   "seconds": 2.08,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_113.mp4": {
+   "frames": 61,
+   "seconds": 2.44,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_114.mp4": {
+   "frames": 24,
+   "seconds": 0.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_115.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_117.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_118.mp4": {
+   "frames": 65,
+   "seconds": 2.6,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_119.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_12.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_120.mp4": {
+   "frames": 80,
+   "seconds": 3.2,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_121.mp4": {
+   "frames": 49,
+   "seconds": 1.96,
+   "detections": {
+    "bird": 49
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_123.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "bird": 34
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_124.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 25
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_125.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "bird": 125
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_126.mp4": {
+   "frames": 30,
+   "seconds": 1.2,
+   "detections": {
+    "bird": 29
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_127.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 15
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_128.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_129.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_13.mp4": {
+   "frames": 97,
+   "seconds": 3.88,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_130.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_131.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_132.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_133.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_135.mp4": {
+   "frames": 18,
+   "seconds": 0.72,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_137.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_138.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_139.mp4": {
+   "frames": 38,
+   "seconds": 1.52,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_14.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_142.mp4": {
+   "frames": 175,
+   "seconds": 7.0,
+   "detections": {
+    "drone": 175
+   },
+   "frames_with_drone": 175,
+   "confirmed": 1
+  },
+  "train_bird_143.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_144.mp4": {
+   "frames": 63,
+   "seconds": 2.52,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_145.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_146.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_147.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_148.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_149.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_15.mp4": {
+   "frames": 24,
+   "seconds": 0.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_150.mp4": {
+   "frames": 55,
+   "seconds": 2.2,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_152.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_153.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_155.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 2
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_157.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_158.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_159.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "bird": 7,
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_16.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_160.mp4": {
+   "frames": 70,
+   "seconds": 2.8,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_161.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 6
+   },
+   "frames_with_drone": 6,
+   "confirmed": 1
+  },
+  "train_bird_163.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "bird": 7,
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 1
+  },
+  "train_bird_164.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_166.mp4": {
+   "frames": 83,
+   "seconds": 3.32,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_168.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_169.mp4": {
+   "frames": 223,
+   "seconds": 8.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_170.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_172.mp4": {
+   "frames": 99,
+   "seconds": 3.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_173.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_174.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_175.mp4": {
+   "frames": 40,
+   "seconds": 1.6,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_176.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 6
+   },
+   "frames_with_drone": 6,
+   "confirmed": 1
+  },
+  "train_bird_177.mp4": {
+   "frames": 66,
+   "seconds": 2.64,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_178.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_179.mp4": {
+   "frames": 135,
+   "seconds": 5.4,
+   "detections": {
+    "drone": 8,
+    "bird": 1
+   },
+   "frames_with_drone": 8,
+   "confirmed": 2
+  },
+  "train_bird_180.mp4": {
+   "frames": 51,
+   "seconds": 2.04,
+   "detections": {
+    "drone": 6,
+    "bird": 1
+   },
+   "frames_with_drone": 6,
+   "confirmed": 1
+  },
+  "train_bird_181.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_182.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 4,
+    "bird": 1
+   },
+   "frames_with_drone": 4,
+   "confirmed": 1
+  },
+  "train_bird_183.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_184.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_185.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {
+    "drone": 5
+   },
+   "frames_with_drone": 5,
+   "confirmed": 1
+  },
+  "train_bird_186.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_188.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_189.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_19.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_191.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 1,
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_193.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_194.mp4": {
+   "frames": 58,
+   "seconds": 2.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_195.mp4": {
+   "frames": 165,
+   "seconds": 6.6,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_196.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_197.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_198.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_199.mp4": {
+   "frames": 80,
+   "seconds": 3.2,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_2.mp4": {
+   "frames": 119,
+   "seconds": 4.76,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_20.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_200.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_201.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_202.mp4": {
+   "frames": 21,
+   "seconds": 0.84,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_203.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_204.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_205.mp4": {
+   "frames": 101,
+   "seconds": 4.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_206.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_207.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 91
+   },
+   "frames_with_drone": 91,
+   "confirmed": 1
+  },
+  "train_bird_208.mp4": {
+   "frames": 63,
+   "seconds": 2.52,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_209.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_21.mp4": {
+   "frames": 225,
+   "seconds": 9.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_210.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "train_bird_211.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 101
+   },
+   "frames_with_drone": 101,
+   "confirmed": 1
+  },
+  "train_bird_213.mp4": {
+   "frames": 42,
+   "seconds": 1.68,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_214.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 7
+   },
+   "frames_with_drone": 7,
+   "confirmed": 0
+  },
+  "train_bird_215.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_216.mp4": {
+   "frames": 82,
+   "seconds": 3.28,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_217.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 9
+   },
+   "frames_with_drone": 8,
+   "confirmed": 2
+  },
+  "train_bird_218.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 15
+   },
+   "frames_with_drone": 15,
+   "confirmed": 1
+  },
+  "train_bird_219.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_22.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_220.mp4": {
+   "frames": 39,
+   "seconds": 1.56,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_221.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_222.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_223.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_224.mp4": {
+   "frames": 47,
+   "seconds": 1.88,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_225.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_226.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 48
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_227.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_229.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_23.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_230.mp4": {
+   "frames": 35,
+   "seconds": 1.4,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_231.mp4": {
+   "frames": 175,
+   "seconds": 7.0,
+   "detections": {
+    "drone": 14
+   },
+   "frames_with_drone": 14,
+   "confirmed": 1
+  },
+  "train_bird_232.mp4": {
+   "frames": 26,
+   "seconds": 1.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_233.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_235.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_237.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_238.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_239.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_241.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_242.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_243.mp4": {
+   "frames": 42,
+   "seconds": 1.68,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_244.mp4": {
+   "frames": 27,
+   "seconds": 1.08,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_245.mp4": {
+   "frames": 226,
+   "seconds": 9.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_246.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_248.mp4": {
+   "frames": 47,
+   "seconds": 1.88,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_249.mp4": {
+   "frames": 52,
+   "seconds": 2.08,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_250.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_251.mp4": {
+   "frames": 26,
+   "seconds": 1.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_252.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_253.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 2
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_255.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_257.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_258.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_259.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_26.mp4": {
+   "frames": 60,
+   "seconds": 2.4,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_260.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_261.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_262.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_263.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_264.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_265.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_266.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_267.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_268.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 5,
+    "bird": 3
+   },
+   "frames_with_drone": 5,
+   "confirmed": 0
+  },
+  "train_bird_269.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_27.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_270.mp4": {
+   "frames": 43,
+   "seconds": 1.72,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_272.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "bird": 3
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_275.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_276.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_277.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_278.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_279.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_280.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_281.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 4
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_282.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_283.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 3,
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_284.mp4": {
+   "frames": 64,
+   "seconds": 2.56,
+   "detections": {
+    "drone": 1,
+    "bird": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_285.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 2,
+    "bird": 1
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_286.mp4": {
+   "frames": 81,
+   "seconds": 3.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_287.mp4": {
+   "frames": 45,
+   "seconds": 1.8,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_288.mp4": {
+   "frames": 99,
+   "seconds": 3.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_289.mp4": {
+   "frames": 46,
+   "seconds": 1.84,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_29.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_290.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_291.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_293.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_294.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_295.mp4": {
+   "frames": 44,
+   "seconds": 1.76,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_296.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_297.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_298.mp4": {
+   "frames": 24,
+   "seconds": 0.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_299.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_3.mp4": {
+   "frames": 38,
+   "seconds": 1.52,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_30.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_300.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 12
+   },
+   "frames_with_drone": 12,
+   "confirmed": 1
+  },
+  "train_bird_301.mp4": {
+   "frames": 133,
+   "seconds": 5.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_302.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_303.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 23
+   },
+   "frames_with_drone": 23,
+   "confirmed": 2
+  },
+  "train_bird_304.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_305.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_306.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_307.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_31.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_310.mp4": {
+   "frames": 28,
+   "seconds": 1.12,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_311.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_312.mp4": {
+   "frames": 101,
+   "seconds": 4.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_313.mp4": {
+   "frames": 40,
+   "seconds": 1.6,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_314.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_315.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_316.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "train_bird_317.mp4": {
+   "frames": 63,
+   "seconds": 2.52,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_318.mp4": {
+   "frames": 94,
+   "seconds": 3.76,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_319.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_320.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 8
+   },
+   "frames_with_drone": 8,
+   "confirmed": 1
+  },
+  "train_bird_321.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_323.mp4": {
+   "frames": 38,
+   "seconds": 1.52,
+   "detections": {
+    "drone": 9
+   },
+   "frames_with_drone": 9,
+   "confirmed": 1
+  },
+  "train_bird_324.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_326.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_327.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_328.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_329.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_331.mp4": {
+   "frames": 63,
+   "seconds": 2.52,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_332.mp4": {
+   "frames": 24,
+   "seconds": 0.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_333.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_334.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_335.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_336.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_338.mp4": {
+   "frames": 20,
+   "seconds": 0.8,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_339.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_34.mp4": {
+   "frames": 36,
+   "seconds": 1.44,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_340.mp4": {
+   "frames": 17,
+   "seconds": 0.68,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_341.mp4": {
+   "frames": 42,
+   "seconds": 1.68,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_342.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_345.mp4": {
+   "frames": 38,
+   "seconds": 1.52,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_347.mp4": {
+   "frames": 52,
+   "seconds": 2.08,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_348.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_35.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_351.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_352.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_354.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 9
+   },
+   "frames_with_drone": 9,
+   "confirmed": 1
+  },
+  "train_bird_355.mp4": {
+   "frames": 59,
+   "seconds": 2.36,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_356.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 1,
+    "bird": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_357.mp4": {
+   "frames": 85,
+   "seconds": 3.4,
+   "detections": {
+    "drone": 26
+   },
+   "frames_with_drone": 26,
+   "confirmed": 1
+  },
+  "train_bird_358.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_359.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_36.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 24
+   },
+   "frames_with_drone": 24,
+   "confirmed": 0
+  },
+  "train_bird_360.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 23
+   },
+   "frames_with_drone": 23,
+   "confirmed": 2
+  },
+  "train_bird_361.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_362.mp4": {
+   "frames": 200,
+   "seconds": 8.0,
+   "detections": {
+    "drone": 82
+   },
+   "frames_with_drone": 82,
+   "confirmed": 1
+  },
+  "train_bird_363.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 16
+   },
+   "frames_with_drone": 16,
+   "confirmed": 2
+  },
+  "train_bird_364.mp4": {
+   "frames": 36,
+   "seconds": 1.44,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_365.mp4": {
+   "frames": 20,
+   "seconds": 0.8,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_366.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_367.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_368.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_369.mp4": {
+   "frames": 22,
+   "seconds": 0.88,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_37.mp4": {
+   "frames": 23,
+   "seconds": 0.92,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_370.mp4": {
+   "frames": 27,
+   "seconds": 1.08,
+   "detections": {
+    "drone": 5
+   },
+   "frames_with_drone": 5,
+   "confirmed": 1
+  },
+  "train_bird_371.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_372.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_373.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_374.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_375.mp4": {
+   "frames": 58,
+   "seconds": 2.32,
+   "detections": {
+    "drone": 50
+   },
+   "frames_with_drone": 50,
+   "confirmed": 1
+  },
+  "train_bird_376.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_377.mp4": {
+   "frames": 83,
+   "seconds": 3.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_378.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "train_bird_380.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_382.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_384.mp4": {
+   "frames": 56,
+   "seconds": 2.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_385.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_386.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_387.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_388.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_389.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "bird": 1,
+    "drone": 6
+   },
+   "frames_with_drone": 6,
+   "confirmed": 1
+  },
+  "train_bird_39.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_390.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 10
+   },
+   "frames_with_drone": 10,
+   "confirmed": 1
+  },
+  "train_bird_391.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_392.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_393.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_394.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_395.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_397.mp4": {
+   "frames": 34,
+   "seconds": 1.36,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_398.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_399.mp4": {
+   "frames": 26,
+   "seconds": 1.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_4.mp4": {
+   "frames": 74,
+   "seconds": 2.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_40.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_400.mp4": {
+   "frames": 18,
+   "seconds": 0.72,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_401.mp4": {
+   "frames": 126,
+   "seconds": 5.04,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_402.mp4": {
+   "frames": 36,
+   "seconds": 1.44,
+   "detections": {
+    "drone": 6
+   },
+   "frames_with_drone": 6,
+   "confirmed": 0
+  },
+  "train_bird_403.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_404.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_405.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_406.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_407.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_409.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_41.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_411.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_414.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_415.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_416.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_417.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_418.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_42.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_420.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_421.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_422.mp4": {
+   "frames": 37,
+   "seconds": 1.48,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_423.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_424.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_425.mp4": {
+   "frames": 38,
+   "seconds": 1.52,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_428.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_429.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_43.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_430.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_431.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_432.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 50
+   },
+   "frames_with_drone": 50,
+   "confirmed": 1
+  },
+  "train_bird_433.mp4": {
+   "frames": 35,
+   "seconds": 1.4,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_434.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_435.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_436.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_438.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "train_bird_439.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_44.mp4": {
+   "frames": 44,
+   "seconds": 1.76,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_440.mp4": {
+   "frames": 60,
+   "seconds": 2.4,
+   "detections": {
+    "drone": 36
+   },
+   "frames_with_drone": 36,
+   "confirmed": 1
+  },
+  "train_bird_441.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_442.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_443.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_444.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_445.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_446.mp4": {
+   "frames": 35,
+   "seconds": 1.4,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_447.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_448.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_449.mp4": {
+   "frames": 23,
+   "seconds": 0.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_45.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_451.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_452.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_453.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_454.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "bird": 3,
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_455.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_457.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_458.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_46.mp4": {
+   "frames": 34,
+   "seconds": 1.36,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_460.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_461.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_462.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_463.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "train_bird_464.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_465.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_466.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 6
+   },
+   "frames_with_drone": 6,
+   "confirmed": 0
+  },
+  "train_bird_467.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {
+    "drone": 125
+   },
+   "frames_with_drone": 125,
+   "confirmed": 1
+  },
+  "train_bird_469.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 50
+   },
+   "frames_with_drone": 50,
+   "confirmed": 1
+  },
+  "train_bird_470.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_471.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_472.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_473.mp4": {
+   "frames": 184,
+   "seconds": 7.36,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_474.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_475.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_477.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_478.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_479.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 25
+   },
+   "frames_with_drone": 25,
+   "confirmed": 1
+  },
+  "train_bird_481.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_482.mp4": {
+   "frames": 82,
+   "seconds": 3.28,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_483.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 1
+  },
+  "train_bird_5.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_50.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_51.mp4": {
+   "frames": 42,
+   "seconds": 1.68,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_52.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_53.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_55.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 25
+   },
+   "frames_with_drone": 25,
+   "confirmed": 1
+  },
+  "train_bird_56.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_57.mp4": {
+   "frames": 179,
+   "seconds": 7.16,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_59.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_6.mp4": {
+   "frames": 21,
+   "seconds": 0.84,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "train_bird_60.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_61.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_62.mp4": {
+   "frames": 41,
+   "seconds": 1.64,
+   "detections": {
+    "drone": 41
+   },
+   "frames_with_drone": 41,
+   "confirmed": 1
+  },
+  "train_bird_63.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_65.mp4": {
+   "frames": 23,
+   "seconds": 0.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_67.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_68.mp4": {
+   "frames": 28,
+   "seconds": 1.12,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_69.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_70.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_72.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_74.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_76.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_79.mp4": {
+   "frames": 26,
+   "seconds": 1.04,
+   "detections": {
+    "drone": 6
+   },
+   "frames_with_drone": 6,
+   "confirmed": 0
+  },
+  "train_bird_8.mp4": {
+   "frames": 32,
+   "seconds": 1.28,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_80.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_81.mp4": {
+   "frames": 73,
+   "seconds": 2.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_82.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "train_bird_83.mp4": {
+   "frames": 98,
+   "seconds": 3.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_85.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_86.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_87.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_88.mp4": {
+   "frames": 115,
+   "seconds": 4.6,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_89.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 7
+   },
+   "frames_with_drone": 7,
+   "confirmed": 0
+  },
+  "train_bird_9.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_91.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 8
+   },
+   "frames_with_drone": 8,
+   "confirmed": 0
+  },
+  "train_bird_92.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_93.mp4": {
+   "frames": 48,
+   "seconds": 1.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_94.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_95.mp4": {
+   "frames": 16,
+   "seconds": 0.64,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_96.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_97.mp4": {
+   "frames": 48,
+   "seconds": 1.92,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_98.mp4": {
+   "frames": 47,
+   "seconds": 1.88,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "train_bird_99.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {
+    "drone": 10
+   },
+   "frames_with_drone": 10,
+   "confirmed": 0
+  },
+  "val_bird_11.mp4": {
+   "frames": 47,
+   "seconds": 1.88,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_111.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_116.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 4,
+    "bird": 1
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "val_bird_122.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "bird": 75
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_134.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_136.mp4": {
+   "frames": 215,
+   "seconds": 8.6,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_140.mp4": {
+   "frames": 43,
+   "seconds": 1.72,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_141.mp4": {
+   "frames": 55,
+   "seconds": 2.2,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_151.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_154.mp4": {
+   "frames": 167,
+   "seconds": 6.68,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_156.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_162.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_165.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_167.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_17.mp4": {
+   "frames": 46,
+   "seconds": 1.84,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_171.mp4": {
+   "frames": 53,
+   "seconds": 2.12,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_18.mp4": {
+   "frames": 45,
+   "seconds": 1.8,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_187.mp4": {
+   "frames": 36,
+   "seconds": 1.44,
+   "detections": {
+    "bird": 3
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_190.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_192.mp4": {
+   "frames": 40,
+   "seconds": 1.6,
+   "detections": {
+    "drone": 4
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "val_bird_212.mp4": {
+   "frames": 60,
+   "seconds": 2.4,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_228.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_234.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_236.mp4": {
+   "frames": 150,
+   "seconds": 6.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_24.mp4": {
+   "frames": 36,
+   "seconds": 1.44,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_240.mp4": {
+   "frames": 40,
+   "seconds": 1.6,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_247.mp4": {
+   "frames": 125,
+   "seconds": 5.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_25.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_254.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_256.mp4": {
+   "frames": 70,
+   "seconds": 2.8,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "val_bird_271.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 30,
+    "bird": 2
+   },
+   "frames_with_drone": 30,
+   "confirmed": 1
+  },
+  "val_bird_273.mp4": {
+   "frames": 39,
+   "seconds": 1.56,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_274.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_28.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_292.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_308.mp4": {
+   "frames": 44,
+   "seconds": 1.76,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_309.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_32.mp4": {
+   "frames": 100,
+   "seconds": 4.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_322.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_325.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_33.mp4": {
+   "frames": 311,
+   "seconds": 12.44,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_330.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_337.mp4": {
+   "frames": 18,
+   "seconds": 0.72,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_343.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_344.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_346.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_349.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "val_bird_350.mp4": {
+   "frames": 24,
+   "seconds": 0.96,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_353.mp4": {
+   "frames": 35,
+   "seconds": 1.4,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_379.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_38.mp4": {
+   "frames": 33,
+   "seconds": 1.32,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_381.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 4,
+    "bird": 1
+   },
+   "frames_with_drone": 4,
+   "confirmed": 1
+  },
+  "val_bird_383.mp4": {
+   "frames": 43,
+   "seconds": 1.72,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "val_bird_396.mp4": {
+   "frames": 46,
+   "seconds": 1.84,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_408.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_410.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_412.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_413.mp4": {
+   "frames": 60,
+   "seconds": 2.4,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "val_bird_419.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_426.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_427.mp4": {
+   "frames": 175,
+   "seconds": 7.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_437.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_450.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_456.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {
+    "drone": 8
+   },
+   "frames_with_drone": 8,
+   "confirmed": 1
+  },
+  "val_bird_459.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_468.mp4": {
+   "frames": 43,
+   "seconds": 1.72,
+   "detections": {
+    "drone": 43
+   },
+   "frames_with_drone": 43,
+   "confirmed": 1
+  },
+  "val_bird_47.mp4": {
+   "frames": 23,
+   "seconds": 0.92,
+   "detections": {
+    "drone": 1
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "val_bird_476.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_48.mp4": {
+   "frames": 36,
+   "seconds": 1.44,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_480.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {
+    "drone": 25
+   },
+   "frames_with_drone": 25,
+   "confirmed": 1
+  },
+  "val_bird_49.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_54.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_58.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_64.mp4": {
+   "frames": 37,
+   "seconds": 1.48,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_66.mp4": {
+   "frames": 25,
+   "seconds": 1.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_7.mp4": {
+   "frames": 41,
+   "seconds": 1.64,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_71.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_73.mp4": {
+   "frames": 31,
+   "seconds": 1.24,
+   "detections": {
+    "drone": 3
+   },
+   "frames_with_drone": 3,
+   "confirmed": 0
+  },
+  "val_bird_75.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_77.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_78.mp4": {
+   "frames": 48,
+   "seconds": 1.92,
+   "detections": {
+    "drone": 2
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "val_bird_84.mp4": {
+   "frames": 75,
+   "seconds": 3.0,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "val_bird_90.mp4": {
+   "frames": 50,
+   "seconds": 2.0,
+   "detections": {
+    "drone": 49
+   },
+   "frames_with_drone": 49,
+   "confirmed": 1
+  }
+ }
+}

@@ -1,0 +1,1643 @@
+{
+ "model": "pisentinel_v3_yolo11n-p2_320.pt",
+ "conf": 0.25,
+ "imgsz": 320,
+ "all": {
+  "videos": 171,
+  "minutes": 29.853888888888886,
+  "frames": 53737,
+  "detections_by_class": {
+   "airplane": 18275,
+   "bird": 15158,
+   "drone": 7,
+   "helicopter": 19440
+  },
+  "frames_with_drone_detection": 7,
+  "frac_frames_with_drone_detection": 0.0001302640638666096,
+  "videos_with_confirmed_track": 0,
+  "confirmed_drone_tracks": 0,
+  "per_hour": {
+   "drone_detections": 14.068518897593838,
+   "confirmed_drone_tracks": 0.0
+  }
+ },
+ "by_tag": {
+  "airplane": {
+   "videos": 59,
+   "minutes": 10.325,
+   "frames": 18585,
+   "detections_by_class": {
+    "airplane": 17710,
+    "bird": 63,
+    "drone": 2
+   },
+   "frames_with_drone_detection": 2,
+   "frac_frames_with_drone_detection": 0.00010761366693570084,
+   "videos_with_confirmed_track": 0,
+   "confirmed_drone_tracks": 0,
+   "per_hour": {
+    "drone_detections": 11.62227602905569,
+    "confirmed_drone_tracks": 0.0
+   }
+  },
+  "bird": {
+   "videos": 51,
+   "minutes": 8.954444444444444,
+   "frames": 16118,
+   "detections_by_class": {
+    "bird": 15076,
+    "drone": 4,
+    "airplane": 557
+   },
+   "frames_with_drone_detection": 4,
+   "frac_frames_with_drone_detection": 0.0002481697481077057,
+   "videos_with_confirmed_track": 0,
+   "confirmed_drone_tracks": 0,
+   "per_hour": {
+    "drone_detections": 26.802332795632214,
+    "confirmed_drone_tracks": 0.0
+   }
+  },
+  "helicopter": {
+   "videos": 61,
+   "minutes": 10.574444444444444,
+   "frames": 19034,
+   "detections_by_class": {
+    "helicopter": 19440,
+    "airplane": 8,
+    "bird": 19,
+    "drone": 1
+   },
+   "frames_with_drone_detection": 1,
+   "frac_frames_with_drone_detection": 5.253756435851634e-05,
+   "videos_with_confirmed_track": 0,
+   "confirmed_drone_tracks": 0,
+   "per_hour": {
+    "drone_detections": 5.674056950719765,
+    "confirmed_drone_tracks": 0.0
+   }
+  }
+ },
+ "confirmed_tracks": [],
+ "per_video": {
+  "V_AIRPLANE_001.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "airplane": 327
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_002.mp4": {
+   "frames": 301,
+   "seconds": 10.033333333333333,
+   "detections": {
+    "airplane": 301
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_003.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "airplane": 327
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_004.mp4": {
+   "frames": 319,
+   "seconds": 10.633333333333333,
+   "detections": {
+    "airplane": 319
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_005.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "airplane": 308
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_006.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "airplane": 321
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_007.mp4": {
+   "frames": 300,
+   "seconds": 10.0,
+   "detections": {
+    "airplane": 304
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_008.mp4": {
+   "frames": 320,
+   "seconds": 10.666666666666666,
+   "detections": {
+    "airplane": 320
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_009.mp4": {
+   "frames": 325,
+   "seconds": 10.833333333333334,
+   "detections": {
+    "airplane": 325
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_010.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "airplane": 192
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_011.mp4": {
+   "frames": 308,
+   "seconds": 10.266666666666667,
+   "detections": {
+    "airplane": 184
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_012.mp4": {
+   "frames": 322,
+   "seconds": 10.733333333333333,
+   "detections": {
+    "airplane": 322
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_013.mp4": {
+   "frames": 308,
+   "seconds": 10.266666666666667,
+   "detections": {
+    "airplane": 308
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_014.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "airplane": 62
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_015.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "airplane": 303
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_016.mp4": {
+   "frames": 324,
+   "seconds": 10.8,
+   "detections": {
+    "airplane": 324
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_017.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "airplane": 313,
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_018.mp4": {
+   "frames": 309,
+   "seconds": 10.3,
+   "detections": {
+    "airplane": 309
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_019.mp4": {
+   "frames": 306,
+   "seconds": 10.2,
+   "detections": {
+    "airplane": 306,
+    "bird": 4
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_020.mp4": {
+   "frames": 309,
+   "seconds": 10.3,
+   "detections": {
+    "airplane": 309
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_021.mp4": {
+   "frames": 319,
+   "seconds": 10.633333333333333,
+   "detections": {
+    "airplane": 319
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_022.mp4": {
+   "frames": 311,
+   "seconds": 10.366666666666667,
+   "detections": {
+    "airplane": 289
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_023.mp4": {
+   "frames": 316,
+   "seconds": 10.533333333333333,
+   "detections": {
+    "airplane": 316
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_024.mp4": {
+   "frames": 329,
+   "seconds": 10.966666666666667,
+   "detections": {
+    "airplane": 329
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_025.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "airplane": 313
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_026.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "airplane": 323
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_027.mp4": {
+   "frames": 321,
+   "seconds": 10.7,
+   "detections": {
+    "airplane": 321
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_028.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "airplane": 294
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_029.mp4": {
+   "frames": 326,
+   "seconds": 10.866666666666667,
+   "detections": {
+    "airplane": 326
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_030.mp4": {
+   "frames": 320,
+   "seconds": 10.666666666666666,
+   "detections": {
+    "airplane": 320
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_031.mp4": {
+   "frames": 301,
+   "seconds": 10.033333333333333,
+   "detections": {
+    "airplane": 294,
+    "bird": 4
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_032.mp4": {
+   "frames": 316,
+   "seconds": 10.533333333333333,
+   "detections": {
+    "airplane": 316
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_033.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "airplane": 323
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_034.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "airplane": 327
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_035.mp4": {
+   "frames": 306,
+   "seconds": 10.2,
+   "detections": {
+    "airplane": 304,
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_036.mp4": {
+   "frames": 307,
+   "seconds": 10.233333333333333,
+   "detections": {
+    "bird": 9,
+    "airplane": 300
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_037.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "airplane": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_038.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "airplane": 312,
+    "drone": 2
+   },
+   "frames_with_drone": 2,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_039.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "airplane": 328
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_040.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "airplane": 323
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_041.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "airplane": 328
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_042.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "airplane": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_043.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "airplane": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_044.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "airplane": 304
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_045.mp4": {
+   "frames": 316,
+   "seconds": 10.533333333333333,
+   "detections": {
+    "airplane": 316
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_046.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "airplane": 304
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_047.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "airplane": 328
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_048.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "airplane": 303
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_049.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "airplane": 313
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_050.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "airplane": 313
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_051.mp4": {
+   "frames": 324,
+   "seconds": 10.8,
+   "detections": {
+    "airplane": 324
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_052.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "airplane": 294,
+    "bird": 44
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_053.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "airplane": 293
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_054.mp4": {
+   "frames": 311,
+   "seconds": 10.366666666666667,
+   "detections": {
+    "airplane": 311
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_055.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "airplane": 303
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_056.mp4": {
+   "frames": 324,
+   "seconds": 10.8,
+   "detections": {
+    "airplane": 324
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_057.mp4": {
+   "frames": 315,
+   "seconds": 10.5,
+   "detections": {
+    "airplane": 315
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_058.mp4": {
+   "frames": 319,
+   "seconds": 10.633333333333333,
+   "detections": {
+    "airplane": 319
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_AIRPLANE_059.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "airplane": 15
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_001.mp4": {
+   "frames": 305,
+   "seconds": 10.166666666666666,
+   "detections": {
+    "bird": 195
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_002.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "bird": 217,
+    "drone": 4,
+    "airplane": 16
+   },
+   "frames_with_drone": 4,
+   "confirmed": 0
+  },
+  "V_BIRD_003.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "bird": 116
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_004.mp4": {
+   "frames": 315,
+   "seconds": 10.5,
+   "detections": {
+    "bird": 227
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_005.mp4": {
+   "frames": 302,
+   "seconds": 10.066666666666666,
+   "detections": {
+    "bird": 846
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_006.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "bird": 75
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_007.mp4": {
+   "frames": 307,
+   "seconds": 10.233333333333333,
+   "detections": {
+    "bird": 297
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_008.mp4": {
+   "frames": 321,
+   "seconds": 10.7,
+   "detections": {
+    "bird": 413
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_009.mp4": {
+   "frames": 325,
+   "seconds": 10.833333333333334,
+   "detections": {},
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_010.mp4": {
+   "frames": 317,
+   "seconds": 10.566666666666666,
+   "detections": {
+    "bird": 236
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_011.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "bird": 469
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_012.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "bird": 255
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_013.mp4": {
+   "frames": 322,
+   "seconds": 10.733333333333333,
+   "detections": {
+    "bird": 233,
+    "airplane": 2
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_014.mp4": {
+   "frames": 329,
+   "seconds": 10.966666666666667,
+   "detections": {
+    "bird": 271
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_015.mp4": {
+   "frames": 329,
+   "seconds": 10.966666666666667,
+   "detections": {
+    "bird": 282
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_016.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "bird": 411
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_017.mp4": {
+   "frames": 306,
+   "seconds": 10.2,
+   "detections": {
+    "bird": 557
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_018.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "bird": 297
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_019.mp4": {
+   "frames": 316,
+   "seconds": 10.533333333333333,
+   "detections": {
+    "bird": 372
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_020.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "bird": 235
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_021.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "bird": 408
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_022.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "bird": 389
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_023.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "bird": 439
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_024.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "bird": 266,
+    "airplane": 47
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_025.mp4": {
+   "frames": 319,
+   "seconds": 10.633333333333333,
+   "detections": {
+    "bird": 319
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_026.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "bird": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_027.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "bird": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_028.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "bird": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_029.mp4": {
+   "frames": 300,
+   "seconds": 10.0,
+   "detections": {
+    "airplane": 165,
+    "bird": 10
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_030.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "bird": 327
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_031.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "bird": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_032.mp4": {
+   "frames": 326,
+   "seconds": 10.866666666666667,
+   "detections": {
+    "bird": 324
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_033.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "bird": 313
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_034.mp4": {
+   "frames": 319,
+   "seconds": 10.633333333333333,
+   "detections": {
+    "bird": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_035.mp4": {
+   "frames": 311,
+   "seconds": 10.366666666666667,
+   "detections": {
+    "airplane": 83,
+    "bird": 252
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_036.mp4": {
+   "frames": 329,
+   "seconds": 10.966666666666667,
+   "detections": {
+    "bird": 329
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_037.mp4": {
+   "frames": 326,
+   "seconds": 10.866666666666667,
+   "detections": {
+    "bird": 325
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_038.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "bird": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_039.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "bird": 310
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_040.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "bird": 291
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_041.mp4": {
+   "frames": 305,
+   "seconds": 10.166666666666666,
+   "detections": {
+    "bird": 333
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_042.mp4": {
+   "frames": 306,
+   "seconds": 10.2,
+   "detections": {
+    "bird": 306
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_043.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "airplane": 152,
+    "bird": 37
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_044.mp4": {
+   "frames": 321,
+   "seconds": 10.7,
+   "detections": {
+    "bird": 272
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_045.mp4": {
+   "frames": 308,
+   "seconds": 10.266666666666667,
+   "detections": {
+    "bird": 300,
+    "airplane": 23
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_046.mp4": {
+   "frames": 311,
+   "seconds": 10.366666666666667,
+   "detections": {
+    "bird": 310
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_047.mp4": {
+   "frames": 322,
+   "seconds": 10.733333333333333,
+   "detections": {
+    "bird": 424,
+    "airplane": 18
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_048.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "bird": 337
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_049.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "airplane": 44
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_050.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "bird": 284,
+    "airplane": 7
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_BIRD_051.mp4": {
+   "frames": 327,
+   "seconds": 10.9,
+   "detections": {
+    "bird": 277
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_001.mp4": {
+   "frames": 301,
+   "seconds": 10.033333333333333,
+   "detections": {
+    "helicopter": 301
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_002.mp4": {
+   "frames": 305,
+   "seconds": 10.166666666666666,
+   "detections": {
+    "helicopter": 309
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_003.mp4": {
+   "frames": 300,
+   "seconds": 10.0,
+   "detections": {
+    "helicopter": 300
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_004.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "helicopter": 314
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_005.mp4": {
+   "frames": 311,
+   "seconds": 10.366666666666667,
+   "detections": {
+    "helicopter": 311
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_006.mp4": {
+   "frames": 315,
+   "seconds": 10.5,
+   "detections": {
+    "helicopter": 315
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_007.mp4": {
+   "frames": 302,
+   "seconds": 10.066666666666666,
+   "detections": {
+    "helicopter": 302,
+    "airplane": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_008.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "helicopter": 288
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_009.mp4": {
+   "frames": 300,
+   "seconds": 10.0,
+   "detections": {
+    "helicopter": 300
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_010.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "helicopter": 286
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_011.mp4": {
+   "frames": 309,
+   "seconds": 10.3,
+   "detections": {
+    "helicopter": 309
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_012.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 314
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_013.mp4": {
+   "frames": 300,
+   "seconds": 10.0,
+   "detections": {
+    "helicopter": 300
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_014.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "helicopter": 303
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_015.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 328
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_016.mp4": {
+   "frames": 306,
+   "seconds": 10.2,
+   "detections": {
+    "helicopter": 323
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_017.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 314
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_018.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "helicopter": 310
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_019.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "helicopter": 313
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_020.mp4": {
+   "frames": 326,
+   "seconds": 10.866666666666667,
+   "detections": {
+    "helicopter": 326
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_021.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 314
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_022.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "helicopter": 303
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_023.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 314
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_024.mp4": {
+   "frames": 302,
+   "seconds": 10.066666666666666,
+   "detections": {
+    "helicopter": 302,
+    "airplane": 7
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_025.mp4": {
+   "frames": 303,
+   "seconds": 10.1,
+   "detections": {
+    "helicopter": 303
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_026.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 317
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_027.mp4": {
+   "frames": 328,
+   "seconds": 10.933333333333334,
+   "detections": {
+    "helicopter": 328
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_028.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "helicopter": 311,
+    "bird": 1
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_029.mp4": {
+   "frames": 317,
+   "seconds": 10.566666666666666,
+   "detections": {
+    "helicopter": 317
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_030.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "helicopter": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_031.mp4": {
+   "frames": 304,
+   "seconds": 10.133333333333333,
+   "detections": {
+    "helicopter": 304
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_032.mp4": {
+   "frames": 307,
+   "seconds": 10.233333333333333,
+   "detections": {
+    "helicopter": 307
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_033.mp4": {
+   "frames": 306,
+   "seconds": 10.2,
+   "detections": {
+    "helicopter": 306
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_034.mp4": {
+   "frames": 317,
+   "seconds": 10.566666666666666,
+   "detections": {
+    "helicopter": 317
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_035.mp4": {
+   "frames": 320,
+   "seconds": 10.666666666666666,
+   "detections": {
+    "helicopter": 320
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_036.mp4": {
+   "frames": 324,
+   "seconds": 10.8,
+   "detections": {
+    "bird": 18,
+    "helicopter": 298
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_037.mp4": {
+   "frames": 319,
+   "seconds": 10.633333333333333,
+   "detections": {
+    "helicopter": 319
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_038.mp4": {
+   "frames": 317,
+   "seconds": 10.566666666666666,
+   "detections": {
+    "helicopter": 438
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_039.mp4": {
+   "frames": 308,
+   "seconds": 10.266666666666667,
+   "detections": {
+    "helicopter": 308
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_040.mp4": {
+   "frames": 316,
+   "seconds": 10.533333333333333,
+   "detections": {
+    "helicopter": 965
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_041.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "helicopter": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_042.mp4": {
+   "frames": 321,
+   "seconds": 10.7,
+   "detections": {
+    "helicopter": 321
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_043.mp4": {
+   "frames": 326,
+   "seconds": 10.866666666666667,
+   "detections": {
+    "drone": 1,
+    "helicopter": 315
+   },
+   "frames_with_drone": 1,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_044.mp4": {
+   "frames": 323,
+   "seconds": 10.766666666666667,
+   "detections": {
+    "helicopter": 323
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_045.mp4": {
+   "frames": 315,
+   "seconds": 10.5,
+   "detections": {
+    "helicopter": 315
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_046.mp4": {
+   "frames": 311,
+   "seconds": 10.366666666666667,
+   "detections": {
+    "helicopter": 311
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_047.mp4": {
+   "frames": 321,
+   "seconds": 10.7,
+   "detections": {
+    "helicopter": 321
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_048.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "helicopter": 310
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_049.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "helicopter": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_050.mp4": {
+   "frames": 318,
+   "seconds": 10.6,
+   "detections": {
+    "helicopter": 318
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_051.mp4": {
+   "frames": 310,
+   "seconds": 10.333333333333334,
+   "detections": {
+    "helicopter": 310
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_052.mp4": {
+   "frames": 301,
+   "seconds": 10.033333333333333,
+   "detections": {
+    "helicopter": 301
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_053.mp4": {
+   "frames": 322,
+   "seconds": 10.733333333333333,
+   "detections": {
+    "helicopter": 322
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_054.mp4": {
+   "frames": 314,
+   "seconds": 10.466666666666667,
+   "detections": {
+    "helicopter": 314
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_055.mp4": {
+   "frames": 301,
+   "seconds": 10.033333333333333,
+   "detections": {
+    "helicopter": 301
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_056.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "helicopter": 312
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_057.mp4": {
+   "frames": 324,
+   "seconds": 10.8,
+   "detections": {
+    "helicopter": 194
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_058.mp4": {
+   "frames": 312,
+   "seconds": 10.4,
+   "detections": {
+    "helicopter": 101
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_059.mp4": {
+   "frames": 313,
+   "seconds": 10.433333333333334,
+   "detections": {
+    "helicopter": 313
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_060.mp4": {
+   "frames": 326,
+   "seconds": 10.866666666666667,
+   "detections": {
+    "helicopter": 326
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  },
+  "V_HELICOPTER_061.mp4": {
+   "frames": 307,
+   "seconds": 10.233333333333333,
+   "detections": {
+    "helicopter": 307
+   },
+   "frames_with_drone": 0,
+   "confirmed": 0
+  }
+ }
+}
